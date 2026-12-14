@@ -24,7 +24,7 @@ Three distinct applications. One idea: **you should be able to do important work
 
 Use standard time-based authentication codes without reaching for your phone. Import a QR code or setup key, unlock locally, and view the current code—even without an internet connection.
 
-**WHAT IT HELPS YOU DO:** Offline verification codes · Multiple accounts · Local encrypted vault · Portable encrypted backup. Optional device protection depends on hardware and platform.
+**WHAT IT HELPS YOU DO:** Offline verification codes · Multiple accounts · Local encrypted vault · Portable encrypted backup. Optional device protection (hardware encryption backed by TPM 2.0 or Enclave on MacOS) depends on hardware and platform.
 
 **[Explore Authenticator →](https://github.com/nexyra-builds/nexyra-desktop-authenticator)**
 
@@ -36,7 +36,7 @@ Use standard time-based authentication codes without reaching for your phone. Im
 
 **Strong passwords. Less friction. No account required.**
 
-Generate a unique password, save it in a local encrypted vault, retrieve it without exposing it on screen, or stage a replacement when it's time to rotate. The setup flow includes backup and optional device protection.
+Generate a unique password, save it in a local encrypted vault, retrieve it without exposing it on screen, or stage a replacement when it's time to rotate. The setup flow includes backup and optional device protection (hardware encryption by TPM 2.0 or Enclave on MacOS).
 
 **WHAT IT HELPS YOU DO:** Generate · Save · Copy · Rotate · Delete · Recover. Passw and Authenticator keep separate vaults and encryption material.
 
